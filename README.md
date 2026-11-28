@@ -26,6 +26,10 @@ Die Webkonverter unter http://masteryun.kr funktionieren einwandfrei.
 «Master YunJinYeongs koreanske romanisering (MYKR)» er en skrivemetode utviklet av Master YunJinYeong i 1999 for å fullt ut fange opp koreanske tegn i ASCII-inputmiljøet.
 Nettkonverteringsprogrammene på http://masteryun.kr fungerer perfekt.
 
+[ Português / Portuguese ]
+'A Romanização da Escrita Coreana pelo Mestre YunJinYeong (MYKR)' é um método de escrita desenvolvido pelo Mestre YunJinYeong em 1999 para permitir a representação completa dos caracteres coreanos em ambientes de entrada ASCII.
+Os conversores web em http://masteryun.kr estão funcionando perfeitamente.
+
 Master YunJinYeong's Korean Romanization(MYKR)  Forward Converter - Version 2.0 (July 9. 2025.)
 MYKR_F_Converter2.html
 
@@ -55,3 +59,6 @@ MYKR_Table_German.pdf
 
 Master YunJinYeong's Korean	Romanization(MYKR) Conversion Table - Norwegian Version 1.0 (July 7. 2025.)
 MYKR_Table_Norwegian.pdf
+
+Master YunJinYeong's Korean Romanization(MYKR) Conversion Table - Portuguese (Updated November 6, 2026)
+MYKR_Table_Portuguese.pdf
